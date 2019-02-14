@@ -19,6 +19,6 @@ You can view a demo of this tool here - https://weaver-peter-86075.netlify.com. 
 1. Clone this repo.
 1. Create a [Firebase](https://firebase.google.com/) accout and add a project. (There is a free plan)
 1. Replace the Firebase script tags in the [public/index.html](public/index.html) with the ones from your Firebase project. This can be found in the Firebase console under ***Authentication -> Web Setup*** as shown below. ![Web Setup](docs/imgs/webSetup.png)
-1. In the Firebase console under ***Database -> Rules***, update read and write to be `true` as shown below. ![Rules](docs/imgs/rules.png)
+1. In the Firebase console under ***Database -> Rules***, update read and write to be `true` as shown below. ![Rules](https://github.com/dhamilton47/agile-poker-2)
 1. Run `yarn install` and `yarn build` in the repo. This will create the `build` directory with all the assets needed. Then you can deploy it as a static website using a free hosting provider like [Netlify](https://www.netlify.com/).
     - After deploying, you may also want to add the domain to the Authorized Domains list in your Firebase console under ***Authentication -> Sign-in Method -> Add Domain*** as shown below. You may also want to remove the localhost entry there as well. ![Authorized Domains](docs/imgs/authDomains.png)
